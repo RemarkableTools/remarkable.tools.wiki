@@ -3,5 +3,5 @@ This wiki is contains the documentation about the tool you can find on [remarkab
 For each tool you can find a short `FAQ` and a `How to use` the tools
 
 The content is organized as follows:
-* [Snapshot](https://github.com/RemarkableTools/remarkable.tools/wiki/SNAPSHOT-tool)
-* [Transactions](https://github.com/RemarkableTools/remarkable.tools/wiki/TRANSACTIONS-tool)
+* [Snapshot](https://github.com/RemarkableTools/remarkable.tools/wiki/Snapshot)
+* [Transactions](https://github.com/RemarkableTools/remarkable.tools/wiki/Transactions)
