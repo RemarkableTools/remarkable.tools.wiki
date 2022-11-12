@@ -14,10 +14,10 @@ Yes, the limit is 10k results. If you need more you need to set the `From` and `
 1. `From` parameter - get all transactions from that DateTime
 2. `To` parameter - get all transactions until that DateTime
 3. `Sender` parameter - sender bech32 address
-4. `Receiver` parameter - receiverbech32 address
-5. `Token` parameter - only one token identifier (e.g. `WEGLD-bd4d79` or `LKMEX-adcdef-123456`)
+4. `Receiver` parameter - receiver bech32 address
+5. `Token` parameter - only one collection/nft/sft/token/metaEsdt identifier (e.g. `WEGLD-bd4d79` or `LKMEX-adcdef-123456` or `NEONCYBERS-1442a8` or `NEONCYBERS-1442a8-01`)
 6. `Status` parameter - status of the transactions
-7. `Order` parameter - order asc/desc by the time of transaction
+7. `Order` parameter - order newest/oldest (most recent first/least recent first)
 8. `Function` parameter - function called inside the transaction (e.g. `ClaimRewards`)
 
 `Result`: You get up to 10k transactions and you can copy hash or download the results
