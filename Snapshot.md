@@ -24,7 +24,29 @@ SFT Collection identifier can also be found on MultiversX marketplace, search th
 
 `Result`: You can choose between multiple layouts and also copy/download the result
 
-*** 
+***
+
+### Snapshot NFT attributes
+1. You can insert the **NFT collections identifier**. It can be only one identifier. <br>
+(e.g. `NFT-123456`) <br>
+
+2. **Exclude Addresses** - wallet addresses that you don't want in the snapshot <br>
+
+3. **Collection JSON** <br>
+This file needs to be generated on website. You can find more details [here](https://github.com/RemarkableTools/remarkable.tools/wiki/Generate-collection-JSON). <br>
+
+4. After this you can get the owners by clicking `Get Owners` <br>
+
+5. Then a new box will appear where you can insert the attributes with the following conditions: <br>
+     - one per line <br>
+     - format: attribute=value <br>
+![image](https://user-images.githubusercontent.com/45915201/214387027-af8c907b-2c06-4bd9-b3a0-3a0b9aeea693.png)
+
+6. `Filter by traits` to get the trait owners <br>
+
+`Result`: You can choose between multiple layouts and also copy/download the result
+
+***
 
 ### Snapshot Token
 1. You need to insert the **Token identifier**. It can be only one identifier.<br/>
